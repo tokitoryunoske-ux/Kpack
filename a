@@ -1,0 +1,10 @@
+# Install and initialize Git LFS (one-time per account)
+git lfs install
+
+# Track all .zip files (replace with your extension)
+git lfs track "*.zip"
+
+# Add the tracking rules and your file, then push
+git add .gitattributes largefile.zip
+git commit -m "Add large file via LFS"
+git push origin main   
